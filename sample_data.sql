@@ -3,8 +3,8 @@ USE lab_loan;
 INSERT INTO categories (name) VALUES
 ('Rangkaian'), ('Elektronik'), ('Multimedia'), ('Perabot');
 
---quantity = unit yang boleh dipinjam sekarang
-INSERT INTO equipment (category_id, code, anme, quantity)
+-- quantity = unit yang boleh dipinjam sekarang
+INSERT INTO equipment (category_id, code, name, quantity)
 VALUES 
 (1, 'NET-01', 'Penguji kabel RJ45', 6),
 (1, 'NET-02', 'Suis 8 port', 4),
@@ -13,7 +13,7 @@ VALUES
 (2, 'ELE-02', 'Multimeter digital', 8),
 (2, 'ELE-03', 'Raspberry Pi 4', 2),
 (3, 'MUL-01', 'Kamera DSLR', 2),
-(3, 'MUL-01', 'Mikrofon USB', 2);
+(3, 'MUL-02', 'Mikrofon USB', 5);
 
 INSERT INTO loans (borrower_name, loan_date, returned_at)
 VALUES
@@ -23,4 +23,4 @@ VALUES
 
 INSERT INTO loan_items (loan_id, equipment_id, quantity)
 VALUES
-(1, 4, 2), (1, 5, 1), (2, 1, 1), (2, 1, 1), (3, 4, 3);
+(1, 4, 2), (1, 5, 1), (2, 1, 1), (2, 2, 1), (3, 4, 3);

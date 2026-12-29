@@ -1,5 +1,5 @@
 -- Pangkalan data pinjaman peralatan makmal
-CREATE DATABSE IF NOT EXISTS lab loan
+CREATE DATABASE IF NOT EXISTS lab_loan
 CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE lab_loan;
 
